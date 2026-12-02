@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/python/
+backend/bin/*.exe
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+backend/test_*.py
+
+# Media, Cache, Temp, Renders
+backend/cache/
+backend/exports/
+backend/projects/
+backend/*.db
+temp/
+cache/
+renders/
+exports/
+*.mp4
+*.mp3
+*.wav
+*.aac
+*.mov
+*.webm
+
+# Build Outputs
+frontend/dist/
+dist/
+build/
+.vercel/
